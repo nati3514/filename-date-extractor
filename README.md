@@ -107,7 +107,7 @@ Free tier: 20 requests/day, 5 requests/minute. More than enough for this demo.
 **Step 2 — Clone and run**
 
 ```bash
-git clone https://github.com/your-username/filename-date-extractor
+git clone https://github.com/nati3514/filename-date-extractor.git
 cd filename-date-extractor
 ```
 
