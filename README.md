@@ -1,10 +1,9 @@
 # AI Filename Date Extractor
 
 > **The problem:** E-commerce platforms name their monthly sales reports differently — regex breaks.  
-> **The fix:** Use AI as a fallback. It reads filenames like a human.
+> **The fix:** Use AI as a fallback. It reads filenames like a human
 
 ---
-
 ## The Problem
 
 Imagine your system processes monthly sales reports from multiple e-commerce platforms — Amazon, Shopify, eBay, Etsy. Each platform names its files differently:
